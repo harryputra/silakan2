@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cek Status | SILAKAN</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="wadah">
+      <a href="index.html" class="logo">SILAKAN</a>
+      <button class="tombol-menu" id="tombolMenu" aria-label="Buka menu">&#9776;</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="lapor.html">Buat Laporan</a></li>
+        <li><a href="cek.html" class="aktif">Cek Status</a></li>
+        <li><a href="login.html">Masuk Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wadah konten">
+    <div class="kartu kartu-sempit">
+      <h1>Cek Status Laporan</h1>
+      <p class="teks-redup">Masukkan kode laporan yang tertera pada bukti laporan.
+         Coba kode contoh: <strong>LPR-261206-482</strong></p>
+
+      <form id="formCek" class="baris-cari">
+        <input type="text" id="kode" placeholder="Contoh: LPR-261206-482">
+        <button type="submit" class="tombol">Cek</button>
+      </form>
+
+      <!-- Hasil pencarian ditampilkan di sini oleh JavaScript -->
+      <div id="hasilCek" class="hasil-cek"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    &copy; 2026 SILAKAN &middot; Sistem Laporan Kerusakan Fasilitas
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/data-dummy.js"></script>
+  <script src="assets/js/cek.js"></script>
+</body>
+</html>

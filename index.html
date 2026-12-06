@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda | SILAKAN</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Navbar: sama di semua halaman publik -->
+  <nav class="navbar">
+    <div class="wadah">
+      <a href="index.html" class="logo">SILAKAN</a>
+      <button class="tombol-menu" id="tombolMenu" aria-label="Buka menu">&#9776;</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html" class="aktif">Beranda</a></li>
+        <li><a href="lapor.html">Buat Laporan</a></li>
+        <li><a href="cek.html">Cek Status</a></li>
+        <li><a href="login.html">Masuk Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Bagian sambutan (hero) -->
+  <header class="hero">
+    <div class="wadah">
+      <h1>Ada fasilitas kampus yang rusak?</h1>
+      <p>Laporkan lewat SILAKAN. Cukup isi formulir singkat, simpan kode laporan,
+         lalu pantau perbaikannya kapan saja.</p>
+      <a href="lapor.html" class="tombol tombol-aksen">Buat Laporan</a>
+      <a href="cek.html" class="tombol tombol-garis">Cek Status</a>
+    </div>
+  </header>
+
+  <!-- Tiga langkah cara melapor -->
+  <main class="wadah konten">
+    <h2>Cara Melapor dalam 3 Langkah</h2>
+    <div class="grid-3">
+      <div class="kartu">
+        <span class="nomor-langkah">1</span>
+        <h3>Isi Formulir</h3>
+        <p>Tulis nama, kategori kerusakan, lokasi, dan uraian singkat.</p>
+      </div>
+      <div class="kartu">
+        <span class="nomor-langkah">2</span>
+        <h3>Simpan Kode</h3>
+        <p>Anda akan menerima kode laporan. Simpan atau cetak buktinya.</p>
+      </div>
+      <div class="kartu">
+        <span class="nomor-langkah">3</span>
+        <h3>Pantau Status</h3>
+        <p>Masukkan kode di halaman Cek Status: Baru, Diproses, atau Selesai.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    &copy; 2026 SILAKAN &middot; Sistem Laporan Kerusakan Fasilitas
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

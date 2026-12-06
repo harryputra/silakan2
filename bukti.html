@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bukti Laporan | SILAKAN</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="wadah">
+      <a href="index.html" class="logo">SILAKAN</a>
+      <button class="tombol-menu" id="tombolMenu" aria-label="Buka menu">&#9776;</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="lapor.html" class="aktif">Buat Laporan</a></li>
+        <li><a href="cek.html">Cek Status</a></li>
+        <li><a href="login.html">Masuk Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wadah konten">
+    <div class="kartu kartu-sempit">
+      <div class="notifikasi notifikasi-sukses">Laporan Anda berhasil dikirim. Terima kasih!</div>
+      <h1>Bukti Laporan</h1>
+      <p>Simpan kode berikut untuk mengecek status laporan:</p>
+      <div class="kode-laporan">LPR-261206-482</div>
+
+      <!-- DATA DUMMY: pada Tahap 3 isi tabel ini diambil dari database -->
+      <table class="tabel-ringkas">
+        <tr><th>Nama Pelapor</th><td>Rina Lestari</td></tr>
+        <tr><th>Kategori</th><td>Listrik</td></tr>
+        <tr><th>Lokasi</th><td>Gedung B, Ruang 204</td></tr>
+        <tr><th>Uraian</th><td>Lampu di atas papan tulis mati sejak Senin.</td></tr>
+        <tr><th>Status</th><td><span class="lencana status-baru">Baru</span></td></tr>
+        <tr><th>Tanggal Lapor</th><td>06-12-2026 09:15</td></tr>
+      </table>
+
+      <div class="baris-tombol">
+        <!-- Tombol Cetak PDF baru berfungsi di Tahap 3 (library Dompdf) -->
+        <a href="#" class="tombol tombol-aksen">Cetak PDF</a>
+        <a href="cek.html" class="tombol tombol-garis">Cek Status</a>
+        <a href="index.html" class="tombol tombol-garis">Beranda</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    &copy; 2026 SILAKAN &middot; Sistem Laporan Kerusakan Fasilitas
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

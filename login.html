@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk Admin | SILAKAN</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="wadah">
+      <a href="index.html" class="logo">SILAKAN</a>
+      <button class="tombol-menu" id="tombolMenu" aria-label="Buka menu">&#9776;</button>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="lapor.html">Buat Laporan</a></li>
+        <li><a href="cek.html">Cek Status</a></li>
+        <li><a href="login.html" class="aktif">Masuk Admin</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wadah konten">
+    <div class="kartu kartu-sempit kartu-login">
+      <h1>Masuk Admin</h1>
+      <p class="teks-redup">Halaman ini khusus petugas sarana prasarana.</p>
+
+      <div class="notifikasi notifikasi-galat" id="pesanLogin" hidden></div>
+
+      <form id="formLogin" action="dasbor.html" method="get" novalidate>
+        <div class="grup-isian">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="admin">
+        </div>
+        <div class="grup-isian">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="********">
+        </div>
+        <button type="submit" class="tombol tombol-penuh">Masuk</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    &copy; 2026 SILAKAN &middot; Sistem Laporan Kerusakan Fasilitas
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/login.js"></script>
+</body>
+</html>

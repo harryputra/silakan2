@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dasbor Admin | SILAKAN</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Navbar admin: menu berbeda dengan halaman publik -->
+  <nav class="navbar">
+    <div class="wadah">
+      <a href="dasbor.html" class="logo">SILAKAN</a>
+      <button class="tombol-menu" id="tombolMenu" aria-label="Buka menu">&#9776;</button>
+      <ul class="menu" id="menu">
+        <li><a href="dasbor.html" class="aktif">Dasbor</a></li>
+        <li><a href="index.html">Keluar</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wadah konten">
+    <div class="judul-dasbor">
+      <h1>Dasbor Laporan</h1>
+      <a href="#" class="tombol tombol-aksen tombol-kecil">Ekspor CSV</a>
+    </div>
+
+    <!-- Kartu ringkasan: angkanya dihitung JavaScript dari data dummy -->
+    <div class="grid-3">
+      <div class="kartu">
+        <span class="lencana status-baru">Baru</span>
+        <p class="angka" id="jumlahBaru">0</p>
+      </div>
+      <div class="kartu">
+        <span class="lencana status-diproses">Diproses</span>
+        <p class="angka" id="jumlahDiproses">0</p>
+      </div>
+      <div class="kartu">
+        <span class="lencana status-selesai">Selesai</span>
+        <p class="angka" id="jumlahSelesai">0</p>
+      </div>
+    </div>
+
+    <!-- Alat penyaring -->
+    <div class="alat-dasbor">
+      <label for="saringStatus">Tampilkan:</label>
+      <select id="saringStatus">
+        <option value="">Semua status</option>
+        <option>Baru</option>
+        <option>Diproses</option>
+        <option>Selesai</option>
+      </select>
+      <input type="search" id="cariTeks" placeholder="Cari nama atau lokasi...">
+    </div>
+
+    <div class="bungkus-tabel">
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Kode</th>
+            <th>Pelapor</th>
+            <th>Kategori</th>
+            <th>Lokasi</th>
+            <th>Status</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <!-- Baris tabel diisi JavaScript dari data dummy -->
+        <tbody id="isiTabel"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="footer">
+    &copy; 2026 SILAKAN &middot; Sistem Laporan Kerusakan Fasilitas
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/data-dummy.js"></script>
+  <script src="assets/js/dasbor.js"></script>
+</body>
+</html>
